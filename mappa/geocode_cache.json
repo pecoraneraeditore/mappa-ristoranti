@@ -107,6 +107,12 @@
     "lat": 45.4750599,
     "lon": 9.2078775
   },
+  "bussarakham|via valenza, 13|milano": {
+    "approssimato": false,
+    "geocoded_at": "2026-12-29",
+    "lat": 45.4511923,
+    "lon": 9.1690534
+  },
   "cantinone san paolo|via vigone, 24|torino": {
     "approssimato": false,
     "geocoded_at": "2026-11-04",
@@ -233,11 +239,23 @@
     "lat": 42.0936173,
     "lon": 11.7914145
   },
+  "forno bianchi|largo delle sette chiese, 16|roma": {
+    "approssimato": false,
+    "geocoded_at": "2026-12-29",
+    "lat": 41.8611374,
+    "lon": 12.485479
+  },
   "gelateria artigianale antonietta cecere|via del lavatore, 84/85|roma": {
     "approssimato": false,
     "geocoded_at": "2026-11-04",
     "lat": 41.901006,
     "lon": 12.4841473
+  },
+  "gelateria numa|via franco sacchetti, 105|roma": {
+    "approssimato": false,
+    "geocoded_at": "2026-12-29",
+    "lat": 41.9486558,
+    "lon": 12.5451766
   },
   "gelati miretti|corso giacomo matteotti, 5|torino": {
     "approssimato": false,
@@ -341,6 +359,12 @@
     "lat": 45.0573151,
     "lon": 7.6817999
   },
+  "la bottega delle tre sorelle|via giovanni xxiii, snc|montelanico": {
+    "approssimato": false,
+    "geocoded_at": "2026-12-29",
+    "lat": 41.6566547,
+    "lon": 13.0433907
+  },
   "la cucina di lido|corso novara, 35|torino": {
     "approssimato": false,
     "geocoded_at": "2026-11-04",
@@ -382,6 +406,12 @@
     "geocoded_at": "2026-11-04",
     "lat": 41.252307,
     "lon": 13.6754676
+  },
+  "labhalo|via giuseppe candiani, 69|roma": {
+    "approssimato": false,
+    "geocoded_at": "2026-12-29",
+    "lat": 41.8925523,
+    "lon": 12.5846472
   },
   "lanificio san salvatore|via sant'anselmo, 30|torino": {
     "approssimato": false,
@@ -599,6 +629,12 @@
     "lat": 41.4693229,
     "lon": 12.9042114
   },
+  "raimondo|via rosa raimondi garibaldi, 4|roma": {
+    "approssimato": false,
+    "geocoded_at": "2026-12-29",
+    "lat": 41.8596854,
+    "lon": 12.4936777
+  },
   "rifugio romano|via volturno, 39/41|roma": {
     "approssimato": false,
     "geocoded_at": "2026-11-04",
@@ -796,6 +832,12 @@
     "geocoded_at": "2026-11-04",
     "lat": 45.4639102,
     "lon": 9.1906398
+  },
+  "vineria risorgimento|piazza del risorgimento, 7|roma": {
+    "approssimato": false,
+    "geocoded_at": "2026-12-29",
+    "lat": 41.9060812,
+    "lon": 12.4577624
   },
   "wau|via cardinale ascanio sforza, 65|milano": {
     "approssimato": true,
