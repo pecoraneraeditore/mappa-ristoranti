@@ -1,9 +1,8 @@
 """Scarica i file master xlsx da Dropbox direttamente nella root del repo.
 
 Da eseguire all'inizio di ogni workflow GitHub Actions che ha bisogno di
-leggere i file master aggiornati (verifica, mappa). I file vengono scaricati
-sempre nella root del repo, esattamente dove li mette sync_github.ps1 e
-dove li cerca verifica_v5.py (DATA_DIR = SCRIPT_DIR).
+leggere i file master aggiornati. I file vengono scaricati sempre nella root
+del repo.
 
 Uso:
     python mappa/fetch_masters.py
@@ -24,9 +23,9 @@ from pathlib import Path
 
 # Mapping nome_file -> URL Dropbox (con ?dl=1 a fine URL).
 MASTERS = {
-    'Roma_2028.xlsx':   'https://www.dropbox.com/scl/fi/qjc214jsrc16qg0splxby/Roma_2028.xlsx?rlkey=qxmy4cz41lgdax3uvyd8omdy1&dl=1',
-    'Milano_2028.xlsx': 'https://www.dropbox.com/scl/fi/ylgl7jutj1og2rb4abq9u/Milano_2028.xlsx?rlkey=ym8pfrmo9eqef2xtr3tsrk85s&dl=1',
-    'Torino_2028.xlsx': 'https://www.dropbox.com/scl/fi/2ed10dmbejs2cruw2hud2/Torino_2028.xlsx?rlkey=qxqdiyaj5u1awp3tpbtp4nj7b&dl=1',
+    'Roma_2028.xlsx':   'https://www.dropbox.com/scl/fi/h61mdxn2tiurithnsmjcv/Roma_2028.xlsx?rlkey=18zkhb229wipz85799q75veka&st=2034pwa3&dl=1',
+    'Milano_2028.xlsx': 'https://www.dropbox.com/scl/fi/ylgl7jutj1og2rb4abq9u/Milano_2028.xlsx?rlkey=ym8pfrmo9eqef2xtr3tsrk85s&st=4dmvro4v&dl=1',
+    'Torino_2028.xlsx': 'https://www.dropbox.com/scl/fi/01838x2tkb4ur80mxn1lw/Torino_2028.xlsx?rlkey=98mlriu51k1lepsclqhdj84zj&st=rn5swkc6&dl=1',
 }
 
 # Timeout download (Dropbox puo' essere lento la prima volta)
