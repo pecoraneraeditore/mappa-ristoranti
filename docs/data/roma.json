@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T15:38:10+00:00",
+  "generated_at": "2026-12-30T07:46:17+00:00",
   "source_file": "Roma_2028.xlsx",
   "citta_default": "Roma",
   "regione": "Lazio",
@@ -51,7 +51,7 @@
       "lon": 12.475582826193566,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Al Madrigale",
@@ -66,7 +66,7 @@
       "lon": 12.799468856073993,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "All'Oro",
@@ -81,7 +81,7 @@
       "lon": 12.472857797358378,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Dieci",
@@ -96,7 +96,7 @@
       "lon": 12.346027068201193,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Enoteca La Torre",
@@ -111,7 +111,7 @@
       "lon": 12.469416,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Idylio by Apreda",
@@ -126,7 +126,7 @@
       "lon": 12.475724304248159,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Il Convivio Troiani",
@@ -141,7 +141,7 @@
       "lon": 12.469218,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Il Pagliaccio",
@@ -156,7 +156,7 @@
       "lon": 12.46731,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Il Tino",
@@ -171,7 +171,7 @@
       "lon": 12.28135,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "La Parolina",
@@ -186,7 +186,7 @@
       "lon": 11.869324,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "La Pergola del Rome Cavalieri",
@@ -201,7 +201,7 @@
       "lon": 12.44587,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "La Trota",
@@ -216,7 +216,7 @@
       "lon": 12.849233562612937,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "L'Osteria dell'Orologio",
@@ -231,7 +231,7 @@
       "lon": 12.230495938459258,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Materia Prima",
@@ -246,7 +246,7 @@
       "lon": 13.043275315132322,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Moma",
@@ -261,7 +261,7 @@
       "lon": 12.49075169807245,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Nomos Ante",
@@ -276,7 +276,7 @@
       "lon": 12.47389240511906,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Orma",
@@ -291,7 +291,7 @@
       "lon": 12.493305170265646,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Pascucci al Porticciolo",
@@ -306,7 +306,7 @@
       "lon": 12.22716,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Per Me",
@@ -321,7 +321,7 @@
       "lon": 12.467369,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Pipero",
@@ -336,7 +336,7 @@
       "lon": 12.468729418833792,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Pulejo",
@@ -351,7 +351,7 @@
       "lon": 12.459611509978469,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Riso Amaro",
@@ -366,7 +366,7 @@
       "lon": 13.429520851065973,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Satricvm",
@@ -381,7 +381,7 @@
       "lon": 12.741789024158267,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Zia Restaurant",
@@ -396,7 +396,7 @@
       "lon": 12.468151597827315,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Atlas",
@@ -411,7 +411,7 @@
       "lon": 12.46814160628199,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Avus",
@@ -426,7 +426,7 @@
       "lon": 12.661724169278287,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Barred",
@@ -441,7 +441,7 @@
       "lon": 12.47970340194892,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Bistrot 64",
@@ -456,7 +456,7 @@
       "lon": 12.465693,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Bless",
@@ -471,7 +471,7 @@
       "lon": 13.569533979965703,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Bottega Tredici",
@@ -486,7 +486,7 @@
       "lon": 12.477053168522314,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Brado",
@@ -501,7 +501,7 @@
       "lon": 12.526235910498862,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Carter Oblio",
@@ -516,7 +516,7 @@
       "lon": 12.470412886480934,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Casa Malgarini",
@@ -531,7 +531,7 @@
       "lon": 12.445162657363523,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Contatto",
@@ -546,7 +546,7 @@
       "lon": 12.682079971135806,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Controluce",
@@ -561,7 +561,7 @@
       "lon": 12.473161859293835,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Cuoco e Camicia",
@@ -576,7 +576,7 @@
       "lon": 12.49378259715966,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Dogma",
@@ -591,7 +591,7 @@
       "lon": 12.509327762628635,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Dopo Lavoro Ricreativo",
@@ -606,7 +606,7 @@
       "lon": 12.679142699972068,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "EGO",
@@ -621,7 +621,7 @@
       "lon": 12.510436468600242,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Enoteca Cavour 313",
@@ -636,7 +636,7 @@
       "lon": 12.489140997855507,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Fase - cucina spontanea",
@@ -651,7 +651,7 @@
       "lon": 12.45722261072789,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Forma",
@@ -666,7 +666,7 @@
       "lon": 11.791671505096023,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Giù Upside Down Restaurant",
@@ -681,7 +681,7 @@
       "lon": 12.391657566485332,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Il Marchese",
@@ -696,7 +696,7 @@
       "lon": 12.475276040814888,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Il Picchio",
@@ -711,7 +711,7 @@
       "lon": 13.25939272388225,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Isotta - Trattoria Cortese",
@@ -726,7 +726,7 @@
       "lon": 12.420218552419353,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "La Ciambella bar à vin",
@@ -741,7 +741,7 @@
       "lon": 12.476929167721275,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "La Perla",
@@ -756,7 +756,7 @@
       "lon": 13.606285625808828,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "La Tana dei Carbonari",
@@ -771,7 +771,7 @@
       "lon": 13.154764983523453,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Locanda Altobelli",
@@ -786,7 +786,7 @@
       "lon": 13.25126488439471,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Mafè - osteria moderna",
@@ -801,7 +801,7 @@
       "lon": 12.515659676806285,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Mare Bistrot",
@@ -816,7 +816,7 @@
       "lon": 12.229643372108379,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Metis",
@@ -831,7 +831,7 @@
       "lon": 12.431732893129244,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Mogano",
@@ -846,7 +846,7 @@
       "lon": 12.391182657110711,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "NUH Osteria Contemporanea",
@@ -861,7 +861,7 @@
       "lon": 12.797750343303488,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "N'Uovo Vino e Cucina",
@@ -876,7 +876,7 @@
       "lon": 12.258518918856508,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Osteria Landi",
@@ -891,7 +891,7 @@
       "lon": 12.279423363648593,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Portale 21 - Opificio di cucina",
@@ -906,7 +906,7 @@
       "lon": 12.647188681944925,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Riccioli d'Oro",
@@ -921,7 +921,7 @@
       "lon": 12.530583132133092,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Ristorante Delicato",
@@ -936,7 +936,7 @@
       "lon": 12.765868603018227,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Ristorante Moi",
@@ -951,7 +951,7 @@
       "lon": 12.472725116371393,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Sbracio",
@@ -966,7 +966,7 @@
       "lon": 12.473684006748922,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Sintesi",
@@ -981,7 +981,7 @@
       "lon": 12.67989353968126,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Specus",
@@ -996,7 +996,7 @@
       "lon": 12.923801830388344,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Stecca",
@@ -1011,7 +1011,7 @@
       "lon": 12.49314319514104,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Tinello Bistrot",
@@ -1026,7 +1026,7 @@
       "lon": 12.650041442329915,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "UMA",
@@ -1041,7 +1041,7 @@
       "lon": 12.484433967171473,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "266 La Barraca",
@@ -1056,7 +1056,7 @@
       "lon": 12.484682470229039,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Acqua Pazza",
@@ -1071,7 +1071,7 @@
       "lon": 12.96705049308031,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Ai Due Otri",
@@ -1086,7 +1086,7 @@
       "lon": 12.470256120446114,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Al Ceppo",
@@ -1101,7 +1101,7 @@
       "lon": 12.49307,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Alla Magnatora",
@@ -1116,7 +1116,7 @@
       "lon": 13.166111144621077,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Angelino \"ai Fori\" dal 1947",
@@ -1131,7 +1131,7 @@
       "lon": 12.488044952550467,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Arcangelo Vino & Cucina",
@@ -1146,7 +1146,7 @@
       "lon": 12.46847,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Armando al Pantheon",
@@ -1161,7 +1161,7 @@
       "lon": 12.476173249793643,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Aventina",
@@ -1176,7 +1176,7 @@
       "lon": 12.483140226361677,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Baccano",
@@ -1191,7 +1191,7 @@
       "lon": 12.4824827843354,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Bacchettone e Zazzà",
@@ -1206,7 +1206,7 @@
       "lon": 13.83952498668336,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Borgo San Giorgio",
@@ -1221,7 +1221,7 @@
       "lon": 12.21542781492913,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Brasserie La Neige",
@@ -1236,7 +1236,7 @@
       "lon": 12.978524800924157,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Buccia",
@@ -1251,7 +1251,7 @@
       "lon": 13.03606710004821,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Casale Verdeluna",
@@ -1266,7 +1266,7 @@
       "lon": 13.122940072405354,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Chalet del Lago",
@@ -1281,7 +1281,7 @@
       "lon": 12.262298,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Chinappi",
@@ -1296,7 +1296,7 @@
       "lon": 12.49867,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Chinappi dal Presidente",
@@ -1311,7 +1311,7 @@
       "lon": 13.607652630053005,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Contrada Rapello",
@@ -1326,7 +1326,7 @@
       "lon": 13.100105868340792,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Contrasto",
@@ -1341,7 +1341,7 @@
       "lon": 12.104647033791682,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Da Fausto",
@@ -1356,7 +1356,7 @@
       "lon": 13.423608570302937,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Da Michele",
@@ -1371,7 +1371,7 @@
       "lon": 12.483926283994933,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Da Santuccio",
@@ -1386,7 +1386,7 @@
       "lon": 13.094445479369977,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "DAHAB",
@@ -1401,7 +1401,7 @@
       "lon": 12.5329026130319,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "De Novo e D'Antico",
@@ -1416,7 +1416,7 @@
       "lon": 12.914128534051267,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Divina Giulia",
@@ -1431,7 +1431,7 @@
       "lon": 13.432337764648151,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Friccico Mangia&Bevi",
@@ -1446,7 +1446,7 @@
       "lon": 12.443463205081821,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Gallo Ristorante di Pesce",
@@ -1461,7 +1461,7 @@
       "lon": 12.513086446955201,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Garibaldi dal 1970",
@@ -1476,7 +1476,7 @@
       "lon": 12.499604457754018,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Hosteria Amedeo",
@@ -1491,7 +1491,7 @@
       "lon": 12.726457668336783,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Il Calice e la Stella",
@@ -1506,7 +1506,7 @@
       "lon": 12.233937183880592,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Il Casaletto",
@@ -1521,7 +1521,7 @@
       "lon": 12.162065798224994,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Il Giardino",
@@ -1536,7 +1536,7 @@
       "lon": 13.431396627622997,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Il Grecale",
@@ -1551,7 +1551,7 @@
       "lon": 12.63058842352796,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Il Pacchero Solitario",
@@ -1566,7 +1566,7 @@
       "lon": 12.65346031505967,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Il Tempo Ritrovato",
@@ -1581,7 +1581,7 @@
       "lon": 13.601183808241768,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Il Torchio",
@@ -1596,7 +1596,7 @@
       "lon": 12.6788,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "La Baia",
@@ -1611,7 +1611,7 @@
       "lon": 12.187736359008044,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "La Bottega delle tre Sorelle",
@@ -1641,7 +1641,7 @@
       "lon": 12.501989933426334,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "La Clessidra",
@@ -1656,7 +1656,7 @@
       "lon": 12.633921659316934,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "La Galleria di Sopra",
@@ -1671,7 +1671,7 @@
       "lon": 12.659688598207646,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "La Lampara",
@@ -1686,7 +1686,7 @@
       "lon": 12.157238084656822,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "La Locanda del Bere",
@@ -1701,7 +1701,7 @@
       "lon": 12.996106920836409,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "La Locanda del Ditirambo",
@@ -1716,7 +1716,7 @@
       "lon": 13.40640249472946,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "La Locanda della Chiocciola",
@@ -1731,7 +1731,7 @@
       "lon": 12.35837,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "La Palazzina",
@@ -1746,7 +1746,7 @@
       "lon": 12.794940064697277,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "La Quercia",
@@ -1761,7 +1761,7 @@
       "lon": 12.47168663452541,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "La Tartaruga",
@@ -1776,7 +1776,7 @@
       "lon": 12.985766105543552,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "La Taverna dei Corsari",
@@ -1791,7 +1791,7 @@
       "lon": 12.692983747345552,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "La Taverna dei Fori Imperiali",
@@ -1806,7 +1806,7 @@
       "lon": 12.488487187748026,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "La Villetta",
@@ -1821,7 +1821,7 @@
       "lon": 13.674452990450922,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Le Murelle",
@@ -1836,7 +1836,7 @@
       "lon": 11.603388514188062,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Leon d'Oro",
@@ -1851,7 +1851,7 @@
       "lon": 12.963527058287966,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Li Somari",
@@ -1866,7 +1866,7 @@
       "lon": 12.79970713972531,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Lo Stuzzichino",
@@ -1881,7 +1881,7 @@
       "lon": 13.520839297515144,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Locanda Bucarelli",
@@ -1896,7 +1896,7 @@
       "lon": 12.502379428658243,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Locanda del Certosino",
@@ -1911,7 +1911,7 @@
       "lon": 13.367864497002419,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Locanda Dorica",
@@ -1926,7 +1926,7 @@
       "lon": 12.779890703535886,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Locanda Nocera",
@@ -1941,7 +1941,7 @@
       "lon": 12.524671900113953,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Locanda Ruggieri",
@@ -1956,7 +1956,7 @@
       "lon": 13.251993414905042,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "L'Osteria di Ianus",
@@ -1971,7 +1971,7 @@
       "lon": 13.080092449249499,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Maksymovych",
@@ -1986,7 +1986,7 @@
       "lon": 12.971942626046786,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Mamma Angelina",
@@ -2001,7 +2001,7 @@
       "lon": 12.51442,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Mamma Orso",
@@ -2016,7 +2016,7 @@
       "lon": 12.518331663946679,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Mangiafuoco",
@@ -2031,7 +2031,7 @@
       "lon": 12.668161285515074,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Mario L'Ostricaro",
@@ -2046,7 +2046,7 @@
       "lon": 13.260863270865306,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Mazzo",
@@ -2061,7 +2061,7 @@
       "lon": 12.513700216760169,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Menabó Vino e Cucina",
@@ -2076,7 +2076,7 @@
       "lon": 12.564047931298228,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Michele Chinappi",
@@ -2091,7 +2091,7 @@
       "lon": 13.612482607618237,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Mile",
@@ -2106,7 +2106,7 @@
       "lon": 12.525035336961903,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Molo 21",
@@ -2121,7 +2121,7 @@
       "lon": 11.854437500073798,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Molo 29",
@@ -2136,7 +2136,7 @@
       "lon": 12.487241246055437,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Mr. Meat Kitchen and Grill",
@@ -2151,7 +2151,7 @@
       "lon": 12.629134123912067,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Mudejar Spiriti e Cucina",
@@ -2166,7 +2166,7 @@
       "lon": 13.436080656231562,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Namo Ristobottega",
@@ -2181,7 +2181,7 @@
       "lon": 11.755402666948667,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Nativa",
@@ -2196,7 +2196,7 @@
       "lon": 12.435936947604876,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Nena Mercato&Cucina",
@@ -2211,7 +2211,7 @@
       "lon": 12.5193398004229,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "NuAN",
@@ -2226,7 +2226,7 @@
       "lon": 12.511021810715755,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Origini - Cibo e Vino",
@@ -2241,7 +2241,7 @@
       "lon": 13.090988229098052,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Orsola",
@@ -2256,7 +2256,7 @@
       "lon": 11.902343389858135,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Osteria “Il Bersagliere”",
@@ -2271,7 +2271,7 @@
       "lon": 12.759,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Osteria Anna",
@@ -2286,7 +2286,7 @@
       "lon": 13.737598964430966,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Osteria del Borgo",
@@ -2301,7 +2301,7 @@
       "lon": 12.3501074152808,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Osteria del Tempo Perso",
@@ -2316,7 +2316,7 @@
       "lon": 13.713537624096158,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Osteria di Maccarese",
@@ -2331,7 +2331,7 @@
       "lon": 12.215484584565644,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Osteria La Briciola",
@@ -2346,7 +2346,7 @@
       "lon": 12.832778674652177,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Osteria Pontina",
@@ -2361,7 +2361,7 @@
       "lon": 12.962171901300696,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Osteria Santa Lucia",
@@ -2376,7 +2376,7 @@
       "lon": 13.350171522051257,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Parco delle Querce",
@@ -2391,7 +2391,7 @@
       "lon": 11.832933159518674,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Pasqualina",
@@ -2406,7 +2406,7 @@
       "lon": 12.681198337651413,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Pastorie",
@@ -2421,7 +2421,7 @@
       "lon": 12.525144733653574,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "PepeNero",
@@ -2436,7 +2436,7 @@
       "lon": 11.894693878467809,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Piazzetta del Sole",
@@ -2451,7 +2451,7 @@
       "lon": 11.714218628838374,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Popina Trattoria",
@@ -2466,7 +2466,7 @@
       "lon": 12.561092348103102,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Porto Quadro",
@@ -2481,7 +2481,7 @@
       "lon": 12.466842337065188,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Prato di Sopra",
@@ -2496,7 +2496,7 @@
       "lon": 12.667098614851087,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Rifugio Romano",
@@ -2511,7 +2511,7 @@
       "lon": 12.499613428164835,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Ristorante Belvedere dal 1933",
@@ -2526,7 +2526,7 @@
       "lon": 12.680824017496183,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Ristorante degli Angeli",
@@ -2541,7 +2541,7 @@
       "lon": 12.49591369874317,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Rosario alla Tenuta del Duca",
@@ -2556,7 +2556,7 @@
       "lon": 12.484964362388412,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "San Tarcisio",
@@ -2571,7 +2571,7 @@
       "lon": 12.541771849129239,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Scottadito",
@@ -2586,7 +2586,7 @@
       "lon": 12.528511057107846,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Sora Maria e Arcangelo",
@@ -2601,7 +2601,7 @@
       "lon": 13.0345,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Terracotta Osteria con Brace",
@@ -2616,7 +2616,7 @@
       "lon": 12.476474882475713,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Tram Tram",
@@ -2631,7 +2631,7 @@
       "lon": 12.518998767361264,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Tratto",
@@ -2646,7 +2646,7 @@
       "lon": 12.476376197614385,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Trattoria Coriolano dal 1935",
@@ -2661,7 +2661,7 @@
       "lon": 12.501653190235846,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Trattoria del Pesce",
@@ -2676,7 +2676,7 @@
       "lon": 12.449311424811357,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Trattoria della Fortuna",
@@ -2691,7 +2691,7 @@
       "lon": 12.607627453941086,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Trattoria Enoteca Assunta",
@@ -2706,7 +2706,7 @@
       "lon": 12.919084950292538,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Trattoria Monti",
@@ -2721,7 +2721,7 @@
       "lon": 12.501906152982816,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Urbano Pescheria Bistrot",
@@ -2736,7 +2736,7 @@
       "lon": 12.500112487751867,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Vineria Cesare dal 1963",
@@ -2751,7 +2751,7 @@
       "lon": 13.255064895137458,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Zero Miglia",
@@ -2760,13 +2760,13 @@
       "zona": "",
       "citta": "Nettuno",
       "telefono": "06/9803030",
-      "recensore": "bloccato per Giulia Maria Bellucci",
-      "categoria": "riservato",
+      "recensore": "Giulia Maria Bellucci",
+      "categoria": "fatto",
       "lat": 41.45726968401786,
       "lon": 12.658143014950678,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "La Barrique",
@@ -2781,7 +2781,7 @@
       "lon": 12.490245384659833,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Latteria",
@@ -2796,7 +2796,7 @@
       "lon": 12.467963626728515,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Roscioli",
@@ -2811,7 +2811,7 @@
       "lon": 12.47304,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Da Cesare",
@@ -2826,7 +2826,7 @@
       "lon": 12.468663924584465,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Da Cesare",
@@ -2841,7 +2841,7 @@
       "lon": 12.440767009468118,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Da Danilo",
@@ -2856,7 +2856,7 @@
       "lon": 12.50534417171851,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Da Enzo al 29",
@@ -2871,7 +2871,7 @@
       "lon": 12.477719,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Felice",
@@ -2886,7 +2886,7 @@
       "lon": 12.4774,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Flavio al Velavevodetto",
@@ -2901,7 +2901,7 @@
       "lon": 12.475999096294194,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Flavio al Velavevodetto",
@@ -2916,7 +2916,7 @@
       "lon": 12.464142926806037,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Hosteria Grappolo d'Oro",
@@ -2931,7 +2931,7 @@
       "lon": 12.472267856071344,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Il Filo Rosso di Coralli",
@@ -2946,7 +2946,7 @@
       "lon": 12.772112791252264,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Il Vecchio Mulino",
@@ -2961,7 +2961,7 @@
       "lon": 12.10922568632703,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Iotto",
@@ -2976,7 +2976,7 @@
       "lon": 12.382607791633975,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "La Tavernaccia",
@@ -2991,7 +2991,7 @@
       "lon": 12.468616835730336,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Mangiadischi la moderna trattoria",
@@ -3006,7 +3006,7 @@
       "lon": 12.52091995617847,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "N'Antro",
@@ -3021,7 +3021,7 @@
       "lon": 12.564254206554264,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "NU' Trattoria Italiana dal 1960",
@@ -3036,7 +3036,7 @@
       "lon": 13.179348485871966,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Osteria al Forno di Agnese",
@@ -3051,7 +3051,7 @@
       "lon": 12.113497979928281,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Osteria Atipika",
@@ -3066,7 +3066,7 @@
       "lon": 12.560791787519987,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Osteria Bonelli",
@@ -3081,7 +3081,7 @@
       "lon": 12.54721882680487,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Osteria del Velodromo Vecchio",
@@ -3096,7 +3096,7 @@
       "lon": 12.533260326804669,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Osteria del Vicolo Fatato",
@@ -3111,7 +3111,7 @@
       "lon": 13.143263568069576,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Osteria Fratelli Mori",
@@ -3126,7 +3126,7 @@
       "lon": 12.479944184016915,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Piatto Romano",
@@ -3141,7 +3141,7 @@
       "lon": 12.475895910130548,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Picchiapò e Scottadito",
@@ -3156,7 +3156,7 @@
       "lon": 12.563564348336344,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Poldo e Gianna",
@@ -3171,7 +3171,7 @@
       "lon": 12.477164624161256,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Rosina - cucina di casa",
@@ -3186,7 +3186,7 @@
       "lon": 12.472366063135837,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Santo Palato",
@@ -3201,7 +3201,7 @@
       "lon": 12.501479897175315,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Trattoria A Casa Di Rita",
@@ -3216,7 +3216,7 @@
       "lon": 12.574820245413388,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Trattoria del Cimino dal 1895",
@@ -3231,7 +3231,7 @@
       "lon": 12.23931432692256,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Trattoria La Rustica",
@@ -3246,7 +3246,7 @@
       "lon": 12.448387461340266,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Trecca - cucina di mercato",
@@ -3261,7 +3261,7 @@
       "lon": 12.4867193562532,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Aiki Pub",
@@ -3276,7 +3276,7 @@
       "lon": 12.455165804001616,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Casaloca",
@@ -3291,7 +3291,7 @@
       "lon": 12.469020215509472,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Galbi",
@@ -3306,7 +3306,7 @@
       "lon": 12.49702,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Gandhi",
@@ -3321,7 +3321,7 @@
       "lon": 12.4841610818317,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Green T.",
@@ -3336,7 +3336,7 @@
       "lon": 12.47882,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Hasekura",
@@ -3351,7 +3351,7 @@
       "lon": 12.49044,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Hiromi La Maison",
@@ -3366,7 +3366,7 @@
       "lon": 12.50364012706348,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Ie Koji",
@@ -3381,7 +3381,7 @@
       "lon": 12.447262379385203,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Ie Koji Sakaba",
@@ -3396,7 +3396,7 @@
       "lon": 12.456856639504878,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Kohaku",
@@ -3411,7 +3411,7 @@
       "lon": 12.490091935219116,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "La Punta Expendio de Agave",
@@ -3426,7 +3426,7 @@
       "lon": 12.477327256677652,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "La Renardière",
@@ -3441,7 +3441,7 @@
       "lon": 12.4862812683395,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Lin",
@@ -3456,7 +3456,7 @@
       "lon": 12.499532,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Mama-ya Ramen",
@@ -3471,7 +3471,7 @@
       "lon": 12.4784744266624,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Mifang",
@@ -3486,7 +3486,7 @@
       "lon": 12.494026367561471,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Mikachan",
@@ -3501,7 +3501,7 @@
       "lon": 12.37636819710183,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Mrgda Ristorante",
@@ -3516,7 +3516,7 @@
       "lon": 12.534503425708023,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Nakai",
@@ -3531,7 +3531,7 @@
       "lon": 12.455728999615204,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Nomisan",
@@ -3546,7 +3546,7 @@
       "lon": 12.425649097172334,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Oolong",
@@ -3561,7 +3561,7 @@
       "lon": 12.473728081882983,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Parseh",
@@ -3576,7 +3576,7 @@
       "lon": 12.538152084567328,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Sakana Sushi",
@@ -3591,7 +3591,7 @@
       "lon": 12.478933,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Sakelleria",
@@ -3606,7 +3606,7 @@
       "lon": 12.484362958918965,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Sinosteria",
@@ -3621,7 +3621,7 @@
       "lon": 12.471885191936787,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Song",
@@ -3636,7 +3636,7 @@
       "lon": 12.470542669629802,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Sushisen",
@@ -3651,7 +3651,7 @@
       "lon": 12.479307751134517,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Umami - trattoria giapponese",
@@ -3666,7 +3666,7 @@
       "lon": 12.509592918233322,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Waraku",
@@ -3681,7 +3681,7 @@
       "lon": 12.5503258237147,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "180g pizzeria romana",
@@ -3696,7 +3696,7 @@
       "lon": 12.552767554597246,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "a Rota - pizzeria romanesca",
@@ -3711,7 +3711,7 @@
       "lon": 12.541153425064028,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Al Setaccio",
@@ -3726,7 +3726,7 @@
       "lon": 12.432010863834714,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Angelo Pezzella",
@@ -3741,7 +3741,7 @@
       "lon": 12.558124497173347,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Avenida Calò",
@@ -3756,7 +3756,7 @@
       "lon": 12.466378868341375,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Baccio e i Gradini",
@@ -3771,7 +3771,7 @@
       "lon": 12.48302194825611,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Berberè",
@@ -3786,7 +3786,7 @@
       "lon": 12.501185257046732,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Berberè",
@@ -3801,7 +3801,7 @@
       "lon": 12.51696685988827,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Brucio - La Contemporanea",
@@ -3816,7 +3816,7 @@
       "lon": 12.469536158518887,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Brucio - La Romana",
@@ -3831,7 +3831,7 @@
       "lon": 12.476108882281245,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Brucio - La Romana",
@@ -3846,7 +3846,7 @@
       "lon": 12.465955806203397,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Clementina",
@@ -3861,7 +3861,7 @@
       "lon": 12.228186297171174,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Crunch!",
@@ -3876,7 +3876,7 @@
       "lon": 12.548199117441754,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Dazio Roma",
@@ -3891,7 +3891,7 @@
       "lon": 12.584569207935605,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Dica33",
@@ -3906,7 +3906,7 @@
       "lon": 12.420044806474543,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Diego Vitagliano",
@@ -3921,7 +3921,7 @@
       "lon": 12.506800983705542,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Diretto Pizza",
@@ -3936,7 +3936,7 @@
       "lon": 12.524187964969805,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Extremis",
@@ -3951,7 +3951,7 @@
       "lon": 12.544744357383331,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Fermentum",
@@ -3966,7 +3966,7 @@
       "lon": 12.559301,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "GianPà",
@@ -3981,7 +3981,7 @@
       "lon": 13.845502442816251,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "GioMà",
@@ -3996,7 +3996,7 @@
       "lon": 12.560274526010256,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "I Quintili",
@@ -4011,7 +4011,7 @@
       "lon": 12.524959735339664,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "I Quintili",
@@ -4026,7 +4026,7 @@
       "lon": 12.487608480279526,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Il Maratoneta",
@@ -4041,7 +4041,7 @@
       "lon": 12.515276404237264,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "InFucina",
@@ -4056,7 +4056,7 @@
       "lon": 12.510853873943299,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "La Gatta Mangiona",
@@ -4071,7 +4071,7 @@
       "lon": 12.44755,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "L'Elementare",
@@ -4086,7 +4086,7 @@
       "lon": 12.46890466376429,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "L'Elementare",
@@ -4101,7 +4101,7 @@
       "lon": 12.566767427702237,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "L'Elementare",
@@ -4116,7 +4116,7 @@
       "lon": 12.469087038279476,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "L'Elementare",
@@ -4131,7 +4131,7 @@
       "lon": 12.50523976805964,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "L'Elementare",
@@ -4146,7 +4146,7 @@
       "lon": 12.53510539717588,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Lucky Ducky",
@@ -4161,7 +4161,7 @@
       "lon": 12.550000491661443,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Magnifica",
@@ -4176,7 +4176,7 @@
       "lon": 12.440016933654404,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Mater",
@@ -4191,7 +4191,7 @@
       "lon": 12.46809191511563,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Piccolo Buco",
@@ -4206,7 +4206,7 @@
       "lon": 12.484637326805725,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Pupillo Pura Pizza",
@@ -4221,7 +4221,7 @@
       "lon": 12.904008685585021,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Santa Pizza",
@@ -4236,7 +4236,7 @@
       "lon": 12.53861511366489,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Santa Romana",
@@ -4251,7 +4251,7 @@
       "lon": 12.459557768049674,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Santini",
@@ -4266,7 +4266,7 @@
       "lon": 12.51991,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Seu Pizza",
@@ -4281,7 +4281,7 @@
       "lon": 12.468353026011055,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Spiazzo",
@@ -4296,7 +4296,7 @@
       "lon": 12.470913890292904,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Svario-Pizza Bar",
@@ -4311,7 +4311,7 @@
       "lon": 12.527771914930938,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "TAC - Thin And Crunchy",
@@ -4326,7 +4326,7 @@
       "lon": 12.437840495591916,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Tonda",
@@ -4341,7 +4341,7 @@
       "lon": 12.529984076615076,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Vico Pizza&Wine",
@@ -4356,7 +4356,7 @@
       "lon": 12.47600905484755,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Artigiano del Caffè",
@@ -4371,7 +4371,7 @@
       "lon": 12.455579926806003,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Bap",
@@ -4386,7 +4386,7 @@
       "lon": 12.498329015048073,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Barnum Café",
@@ -4401,7 +4401,7 @@
       "lon": 12.469955140934053,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Café Merenda",
@@ -4416,7 +4416,7 @@
       "lon": 12.479053579343065,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Caffè Colombo",
@@ -4431,7 +4431,7 @@
       "lon": 12.430554205833674,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Caffè Conti",
@@ -4446,7 +4446,7 @@
       "lon": 12.647856071662343,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Caffè Fleming",
@@ -4461,7 +4461,7 @@
       "lon": 12.473490043464661,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Casa Manfredi",
@@ -4476,7 +4476,7 @@
       "lon": 12.485164055766083,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Casa Manfredi Teatro",
@@ -4491,7 +4491,7 @@
       "lon": 12.479134091607376,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Casa Matti",
@@ -4506,7 +4506,7 @@
       "lon": 12.462375215196827,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Cristalli di Zucchero",
@@ -4521,7 +4521,7 @@
       "lon": 12.446674948086399,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "D'Antoni dal 1974",
@@ -4536,7 +4536,7 @@
       "lon": 12.56472756607659,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Faro - Caffè Specialty",
@@ -4551,7 +4551,7 @@
       "lon": 12.498393470074145,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Fax Factory",
@@ -4566,7 +4566,7 @@
       "lon": 12.532784771047274,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Federico Prodon Pâtisserie",
@@ -4581,7 +4581,7 @@
       "lon": 12.48133881537081,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Forno Conti & Co.",
@@ -4596,7 +4596,7 @@
       "lon": 12.503134667689771,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Forno Ritorno",
@@ -4611,7 +4611,7 @@
       "lon": 12.475915397175278,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Gastromario",
@@ -4626,7 +4626,7 @@
       "lon": 12.518999744596348,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Grani, farine e caffè",
@@ -4641,7 +4641,7 @@
       "lon": 12.458247270320111,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Il Tuo Fornaio",
@@ -4656,7 +4656,7 @@
       "lon": 12.484565620856928,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Krapfen Paglia",
@@ -4671,7 +4671,7 @@
       "lon": 12.278504758844061,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "La Brocca Bakery",
@@ -4686,7 +4686,7 @@
       "lon": 12.658494521260268,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Le Levain Café",
@@ -4701,7 +4701,7 @@
       "lon": 12.498479726624083,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Lievito Francesco Arnesano",
@@ -4716,7 +4716,7 @@
       "lon": 12.488055023637733,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Love",
@@ -4731,7 +4731,7 @@
       "lon": 12.452050569254027,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Manis bistrot",
@@ -4746,7 +4746,7 @@
       "lon": 12.4526481316904,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Marzapane Café & Bakery",
@@ -4761,7 +4761,7 @@
       "lon": 12.47508782765937,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Nero Vaniglia",
@@ -4776,7 +4776,7 @@
       "lon": 12.489881,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "ØRA Specialty Coffee",
@@ -4791,7 +4791,7 @@
       "lon": 12.492710531218972,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Otaleg!",
@@ -4806,7 +4806,7 @@
       "lon": 12.458559529402644,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Pasticceria Barberini",
@@ -4821,7 +4821,7 @@
       "lon": 12.478746,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Pasticceria Walter Musco",
@@ -4836,7 +4836,7 @@
       "lon": 12.50225810437411,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Pontisso",
@@ -4851,7 +4851,7 @@
       "lon": 12.46432464174101,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Roscioli Caffè",
@@ -4866,7 +4866,7 @@
       "lon": 12.474435,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Santi Sebastiano e Valentino",
@@ -4881,7 +4881,7 @@
       "lon": 12.500766,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Sensorio Coffee Lab",
@@ -4896,7 +4896,7 @@
       "lon": 12.474782372271504,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "TE Caffè",
@@ -4911,7 +4911,7 @@
       "lon": 12.463278381262604,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Aqla",
@@ -4926,7 +4926,7 @@
       "lon": 12.45750701066798,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Aromaticus",
@@ -4941,7 +4941,7 @@
       "lon": 12.494481556494712,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Bottega Popolare",
@@ -4956,7 +4956,7 @@
       "lon": 12.452050569254027,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Cafè Conti & Co.",
@@ -4971,7 +4971,7 @@
       "lon": 12.501545566354636,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Cheebo",
@@ -4986,7 +4986,7 @@
       "lon": 12.607500583017641,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Cus Cus",
@@ -5001,7 +5001,7 @@
       "lon": 12.51832,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Dondolo",
@@ -5016,7 +5016,7 @@
       "lon": 12.53491817091858,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Drogherie del Mare",
@@ -5031,7 +5031,7 @@
       "lon": 12.49889141741036,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Gramigna Resistenza Culinaria",
@@ -5046,7 +5046,7 @@
       "lon": 12.475508246414972,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Il Bico Umbro",
@@ -5061,7 +5061,7 @@
       "lon": 12.368606722541779,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Il Maritozzo Rosso",
@@ -5076,7 +5076,7 @@
       "lon": 12.4730372294189,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Il Maritozzo Rosso",
@@ -5091,7 +5091,7 @@
       "lon": 12.4683210099951,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Jiamo Lab",
@@ -5106,7 +5106,7 @@
       "lon": 12.499444253925505,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "La Differenza",
@@ -5121,7 +5121,7 @@
       "lon": 12.508999,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Luna",
@@ -5136,7 +5136,7 @@
       "lon": 12.48846363632299,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "MAE Café, Vin et Cuisine",
@@ -5151,7 +5151,7 @@
       "lon": 12.45443009908503,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Mordi & Vai",
@@ -5166,7 +5166,7 @@
       "lon": 12.473177,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Mordi Roma",
@@ -5181,7 +5181,7 @@
       "lon": 12.501663818394261,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Origine",
@@ -5196,7 +5196,7 @@
       "lon": 12.475364777341564,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Radici - pizzicheria salentina",
@@ -5211,7 +5211,7 @@
       "lon": 12.505820503842616,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Radici Social Food",
@@ -5226,7 +5226,7 @@
       "lon": 12.527291162274222,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Sicché - Roba toscana",
@@ -5241,7 +5241,7 @@
       "lon": 12.473823563034474,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Slow",
@@ -5256,7 +5256,7 @@
       "lon": 12.474442597175807,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Tulipane",
@@ -5271,7 +5271,7 @@
       "lon": 12.467054957106887,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Babingtons",
@@ -5286,7 +5286,7 @@
       "lon": 12.482329083835822,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Caffè Doria",
@@ -5301,7 +5301,7 @@
       "lon": 12.481531588009325,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Fabrica",
@@ -5316,7 +5316,7 @@
       "lon": 12.451896395976904,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Hotel Vilòn",
@@ -5331,7 +5331,7 @@
       "lon": 12.476496975746466,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Libera",
@@ -5346,7 +5346,7 @@
       "lon": 12.51928785232877,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Pasticceria Charlotte",
@@ -5361,7 +5361,7 @@
       "lon": 12.516472741777145,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Shell",
@@ -5376,7 +5376,7 @@
       "lon": 12.509087605289722,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Velo Pasticceria",
@@ -5391,7 +5391,7 @@
       "lon": 12.477928386286008,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "BOSCO - officine del tartufo",
@@ -5406,7 +5406,7 @@
       "lon": 12.526510556071027,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Duke's - Fine Casual Bar & Restaurant",
@@ -5421,7 +5421,7 @@
       "lon": 12.48583822949093,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Enoteca L'Antidoto",
@@ -5436,7 +5436,7 @@
       "lon": 12.468895327658945,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Il Goccetto",
@@ -5451,7 +5451,7 @@
       "lon": 12.46718,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "LATTA - Fermenti e miscele",
@@ -5460,13 +5460,13 @@
       "zona": "Ostiense",
       "citta": "Roma",
       "telefono": "06/88923791",
-      "recensore": "bloccato per Vanessa Picena",
-      "categoria": "riservato",
+      "recensore": "Vanessa Picena",
+      "categoria": "fatto",
       "lat": 41.87200522284544,
       "lon": 12.470604095038858,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Mine",
@@ -5481,7 +5481,7 @@
       "lon": 12.472749994467268,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Mostò",
@@ -5496,7 +5496,7 @@
       "lon": 12.466308567141766,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Ovosodo",
@@ -5511,7 +5511,7 @@
       "lon": 12.455628600545493,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "oWine",
@@ -5526,7 +5526,7 @@
       "lon": 12.4818675971739,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Piano C - Circolo del vino",
@@ -5541,7 +5541,7 @@
       "lon": 12.511140539031196,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Ruvido",
@@ -5556,7 +5556,7 @@
       "lon": 12.504391109848449,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Sottobanco",
@@ -5571,7 +5571,7 @@
       "lon": 12.482428411378597,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Spaccio Grosso",
@@ -5586,7 +5586,7 @@
       "lon": 12.501545145639216,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Tante Care Cose",
@@ -5601,7 +5601,7 @@
       "lon": 12.538421297175331,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Tibibbo",
@@ -5616,7 +5616,7 @@
       "lon": 12.489860861650634,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "200 gradi",
@@ -5631,7 +5631,7 @@
       "lon": 12.456550380420426,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "53 Untitled",
@@ -5646,7 +5646,7 @@
       "lon": 12.475016799915029,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Alicina",
@@ -5661,7 +5661,7 @@
       "lon": 12.469457300556774,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Aromaticus",
@@ -5676,7 +5676,7 @@
       "lon": 12.470900481817878,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Ciaparat",
@@ -5691,7 +5691,7 @@
       "lon": 12.519000292740174,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Concreto Cucina e Vino",
@@ -5706,7 +5706,7 @@
       "lon": 12.473107178750467,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Dumpling Bar",
@@ -5721,7 +5721,7 @@
       "lon": 12.464155869317132,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Enofficina",
@@ -5736,7 +5736,7 @@
       "lon": 12.453413899563209,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Er Macellaio",
@@ -5751,7 +5751,7 @@
       "lon": 12.42485177619437,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Forno Bianchi",
@@ -5781,7 +5781,7 @@
       "lon": 12.538120533459496,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Koû Koû",
@@ -5796,7 +5796,7 @@
       "lon": 12.459433505442808,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Lento - Vineria con Cucina",
@@ -5811,7 +5811,7 @@
       "lon": 12.530558325857568,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Para Compartir",
@@ -5826,7 +5826,7 @@
       "lon": 12.55650481491088,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Raimondo",
@@ -5856,7 +5856,7 @@
       "lon": 12.511007347543519,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Scima",
@@ -5871,7 +5871,7 @@
       "lon": 12.548107965635207,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Taps",
@@ -5886,7 +5886,7 @@
       "lon": 12.550595041017301,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Vetro",
@@ -5901,7 +5901,7 @@
       "lon": 12.459925529807679,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Vineria Risorgimento",
@@ -5931,7 +5931,7 @@
       "lon": 12.476208881576074,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Drink Kong",
@@ -5946,7 +5946,7 @@
       "lon": 12.497850366132784,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Drink Kong",
@@ -5961,7 +5961,7 @@
       "lon": 12.47645557092795,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Jerry Thomas Speakeasy",
@@ -5976,7 +5976,7 @@
       "lon": 12.467907,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "N.O.D.O.",
@@ -5991,7 +5991,7 @@
       "lon": 12.475941553821517,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Pork’n’Roll",
@@ -6006,7 +6006,7 @@
       "lon": 12.536482,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Agostino",
@@ -6021,7 +6021,7 @@
       "lon": 12.50864619736015,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Al Settimo Gelo",
@@ -6036,7 +6036,7 @@
       "lon": 12.461357,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "amARanto",
@@ -6051,7 +6051,7 @@
       "lon": 12.503515697360243,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Amerina - la pizzetta",
@@ -6066,7 +6066,7 @@
       "lon": 12.473605085624222,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Antico Forno Roscioli",
@@ -6081,7 +6081,7 @@
       "lon": 12.47427,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Arte Bianca di Gabriele",
@@ -6096,7 +6096,7 @@
       "lon": 12.437933326023787,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Becco",
@@ -6111,7 +6111,7 @@
       "lon": 12.449072614604544,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Claudio Torcè",
@@ -6126,7 +6126,7 @@
       "lon": 12.480535626806613,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Claudio Torcè",
@@ -6141,7 +6141,7 @@
       "lon": 12.471950820669651,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Claudio Torcè",
@@ -6156,7 +6156,7 @@
       "lon": 12.485765197357281,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Claudio Torcè",
@@ -6171,7 +6171,7 @@
       "lon": 12.477301553645834,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Come il Latte",
@@ -6186,7 +6186,7 @@
       "lon": 12.49627,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Crema Alta Gelateria",
@@ -6201,7 +6201,7 @@
       "lon": 12.468566925704335,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Crema Alta Gelateria",
@@ -6216,7 +6216,7 @@
       "lon": 12.454791300000004,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Cremeria Alpi",
@@ -6231,7 +6231,7 @@
       "lon": 12.493081,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Cremeria Alpi",
@@ -6246,7 +6246,7 @@
       "lon": 12.350045807877244,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Cremeria Alpi",
@@ -6261,7 +6261,7 @@
       "lon": 12.36917406460187,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Cremeria Aurelia",
@@ -6276,7 +6276,7 @@
       "lon": 12.431159041384577,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Criollo - Il Bistrot Del Gelato",
@@ -6291,7 +6291,7 @@
       "lon": 12.4667688202176,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Crunch Teglia",
@@ -6306,7 +6306,7 @@
       "lon": 12.543196179489014,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Da Tullio",
@@ -6321,7 +6321,7 @@
       "lon": 12.438463697176896,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Don Choc",
@@ -6336,7 +6336,7 @@
       "lon": 12.473266559018171,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "El maiz",
@@ -6351,7 +6351,7 @@
       "lon": 12.45422,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Fatamorgana",
@@ -6366,7 +6366,7 @@
       "lon": 12.510454,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Fatamorgana",
@@ -6381,7 +6381,7 @@
       "lon": 12.479012806717591,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Fatamorgana",
@@ -6396,7 +6396,7 @@
       "lon": 12.492918,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Fatamorgana",
@@ -6411,7 +6411,7 @@
       "lon": 12.474229487461118,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Fatamorgana",
@@ -6426,7 +6426,7 @@
       "lon": 12.469385,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Fior di Luna",
@@ -6441,7 +6441,7 @@
       "lon": 12.47250116930707,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Frumentario",
@@ -6456,7 +6456,7 @@
       "lon": 12.514637510161037,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Futura",
@@ -6471,7 +6471,7 @@
       "lon": 12.476028299951809,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Gelasio",
@@ -6486,7 +6486,7 @@
       "lon": 12.432047522199337,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Gelateria Artigianale Antonietta Cecere",
@@ -6501,7 +6501,7 @@
       "lon": 12.484294317991203,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Gelateria daRe",
@@ -6516,7 +6516,7 @@
       "lon": 12.511186,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Gelateria dei Gracchi",
@@ -6531,7 +6531,7 @@
       "lon": 12.46698,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Gelateria dei Gracchi",
@@ -6546,7 +6546,7 @@
       "lon": 12.47605,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Gelateria I Gemelli",
@@ -6561,7 +6561,7 @@
       "lon": 12.486325569311802,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Gelateria I Mannari",
@@ -6576,7 +6576,7 @@
       "lon": 12.486991,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Gelateria Numa",
@@ -6606,7 +6606,7 @@
       "lon": 12.560015468324142,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Gelato d'Essai",
@@ -6621,7 +6621,7 @@
       "lon": 12.575053367910607,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Gelato Romano",
@@ -6636,7 +6636,7 @@
       "lon": 12.52224007569901,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Gelato Romano",
@@ -6651,7 +6651,7 @@
       "lon": 12.53587939717586,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Giuffrè forno & gelato",
@@ -6666,7 +6666,7 @@
       "lon": 12.466027097175102,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Gori Gelato",
@@ -6681,7 +6681,7 @@
       "lon": 12.535995,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Günther Gelato",
@@ -6696,7 +6696,7 @@
       "lon": 12.475350898211257,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Günther Gelato",
@@ -6711,7 +6711,7 @@
       "lon": 12.471795340539828,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Inverso",
@@ -6726,7 +6726,7 @@
       "lon": 12.443646768342687,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Kuxkatan Pizzeria e Pupuseria",
@@ -6741,7 +6741,7 @@
       "lon": 12.514491203979222,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "L’Oca Grassa",
@@ -6756,7 +6756,7 @@
       "lon": 12.44292111103841,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "La Casa del Cremolato",
@@ -6771,7 +6771,7 @@
       "lon": 12.50915,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "La Gourmandise",
@@ -6786,7 +6786,7 @@
       "lon": 12.462164,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Labhalo",
@@ -6816,7 +6816,7 @@
       "lon": 12.4737675587329,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Lina - La Pizza in Teglia",
@@ -6831,7 +6831,7 @@
       "lon": 12.449527826012222,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Neve di Latte",
@@ -6846,7 +6846,7 @@
       "lon": 12.47065,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Neve di Latte",
@@ -6861,7 +6861,7 @@
       "lon": 12.517398696641532,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Neve di Latte",
@@ -6876,7 +6876,7 @@
       "lon": 12.464954,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Neve di Latte",
@@ -6891,7 +6891,7 @@
       "lon": 12.488847956082695,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Neve di Latte",
@@ -6906,7 +6906,7 @@
       "lon": 12.467772982293546,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Neve di Latte",
@@ -6921,7 +6921,7 @@
       "lon": 12.445937719674083,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Nonnarè",
@@ -6936,7 +6936,7 @@
       "lon": 12.484964362388412,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Otaleg!",
@@ -6951,7 +6951,7 @@
       "lon": 12.443179,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Pane e Tempesta",
@@ -6966,7 +6966,7 @@
       "lon": 12.446115551443748,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Panificio Marè Prati",
@@ -6981,7 +6981,7 @@
       "lon": 12.458937554337178,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Pinsere",
@@ -6996,7 +6996,7 @@
       "lon": 12.497874970172353,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Pizza Chef",
@@ -7011,7 +7011,7 @@
       "lon": 12.527164725247722,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Pizzarium",
@@ -7026,7 +7026,7 @@
       "lon": 12.44659,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "POP Pizzeria Popolare",
@@ -7041,7 +7041,7 @@
       "lon": 12.564722914965321,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Prelibato",
@@ -7056,7 +7056,7 @@
       "lon": 12.457890597158988,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Ruver - teglia frazionata",
@@ -7071,7 +7071,7 @@
       "lon": 12.486432671164206,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Salmoneria",
@@ -7086,7 +7086,7 @@
       "lon": 12.476080756255257,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Salmoneria",
@@ -7101,7 +7101,7 @@
       "lon": 12.475291,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "San Biagio pizza e bolle",
@@ -7116,7 +7116,7 @@
       "lon": 12.461712240915844,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "San Biagio pizza e bolle",
@@ -7131,7 +7131,7 @@
       "lon": 12.462815042542136,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Sancho",
@@ -7146,7 +7146,7 @@
       "lon": 12.458937554337178,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Sancho",
@@ -7161,7 +7161,7 @@
       "lon": 12.458937554337178,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Stefano Ferrara - Formaessenza",
@@ -7176,7 +7176,7 @@
       "lon": 12.472494809178318,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "SupplicAmy",
@@ -7191,7 +7191,7 @@
       "lon": 12.487110066490558,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Sveglia - Pizza in Teglia",
@@ -7206,7 +7206,7 @@
       "lon": 12.512420332040685,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Terra Gelato",
@@ -7221,7 +7221,7 @@
       "lon": 12.499498820489299,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Tiella",
@@ -7236,7 +7236,7 @@
       "lon": 12.505160938281003,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Tiella",
@@ -7251,7 +7251,7 @@
       "lon": 12.56900545607194,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Trapizzino",
@@ -7266,7 +7266,7 @@
       "lon": 12.465668947675,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Trapizzino",
@@ -7281,7 +7281,7 @@
       "lon": 12.5215692562552,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Trapizzino",
@@ -7296,7 +7296,7 @@
       "lon": 12.4736341126859,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Trapizzino",
@@ -7311,7 +7311,7 @@
       "lon": 12.4699505445979,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Zelato",
@@ -7326,7 +7326,7 @@
       "lon": 12.51498687562776,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     },
     {
       "nome": "Zia Rosetta",
@@ -7341,7 +7341,7 @@
       "lon": 12.493529,
       "approssimato": false,
       "manuale": true,
-      "geocoded_at": "2026-12-29"
+      "geocoded_at": "2026-12-30"
     }
   ],
   "geocoding_failed": [],
@@ -7355,10 +7355,10 @@
     "con_recensore": 268,
     "con_telefono": 487,
     "per_categoria": {
-      "riservato": 237,
+      "riservato": 235,
       "da_fare": 141,
       "per_editori": 77,
-      "fatto": 27,
+      "fatto": 29,
       "da_finire": 4,
       "non_recensibile": 1
     },
